@@ -439,9 +439,14 @@ NEXT to: Ghali and Noa
 
 <!-- Account verification: simoouahbiGHALINOA -->
 
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
 
+**Cybersecurity Audit Registry** - Rust append-only SHA-256 registry for verifiable cybersecurity actions.
 
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-cybersecurity-audit-registry/](https://simoouahbighalinoa.github.io/eco-cybersecurity-audit-registry/)
 
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
-
-
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
